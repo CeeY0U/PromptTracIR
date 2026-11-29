@@ -2,6 +2,17 @@
 
 All notable changes to PromptTracIR. Versions follow [ROADMAP.md](ROADMAP.md).
 
+## [1.0.2] - 2026-11-29
+
+### Added
+- `docs/USER_MANUAL.pdf` and `docs/USER_MANUAL.docx`: environment setup, generating lab data,
+  processing runs, reproducing every published result (including the AgentDFIR comparison),
+  the analyst UI, troubleshooting and a command reference. Linked from the README.
+- README: installing from the release wheel (analysis commands only).
+
+### Changed
+- ROADMAP section 2: the repo hygiene row no longer claims a licence file.
+
 ## [1.0.1] - 2026-11-25
 
 Final fixes. No metric changed: apart from one sentence in the baselines section (below),

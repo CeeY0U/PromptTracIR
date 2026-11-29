@@ -45,7 +45,7 @@ Updated 25 Nov 2026 (v1.0.1). The first version of this table (11 Nov) compared 
 | Scenarios | AgentDojo seeds tasks and attacker goals | 5 scenarios written for the Windows lab | AgentDojo's tasks run against simulated tools written in Python (a mock bank, mock email), not real programs on an operating system, so seeding from it would not produce the Windows processes, files and network traffic the evaluation measures. The scenarios borrow attack outcomes and delivery patterns from AgentDojo, Greshake et al. and EchoLeak instead. |
 | Analyst study | Timed comparison with Plaso / Timesketch, System Usability Scale | Cut | No ethics clearance or time before 29 Nov (section 6); Table III reports it as not measured. |
 | Observability stack | OpenTelemetry, OpenLLMetry and self-hosted Langfuse spans | Importer only | Neither lab agent emits OpenTelemetry spans (the harness writes its own trace, Claude Code its session log), so there was nothing for Langfuse to collect. The importer reads OpenLLMetry attributes and is tested on synthetic spans. |
-| Repo hygiene | n/a | Done (v0.1.1) | `.gitignore`, CI, changelog, licence. |
+| Repo hygiene | n/a | Done (v0.1.1) | `.gitignore`, CI and changelog; the user manual added in v1.0.2. No licence file has been added. |
 
 ## 3. Version ladder
 
